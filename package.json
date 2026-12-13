@@ -1,7 +1,6 @@
-
 {
-  "name": "brawl-server",
-  "version": "1.1.0",
+  "name": "crossover-brawl-server",
+  "version": "1.9.0",
   "private": true,
   "main": "index.js",
   "scripts": {
@@ -10,4 +9,3 @@
   "dependencies": {
     "ws": "^8.18.0"
   }
-}
